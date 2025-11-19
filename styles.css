@@ -1,0 +1,115 @@
+
+/* Modern CV styles -------------------------------------------------- */
+:root{
+  --bg: #0f172a10; /* very light */
+  --surface: #ffffff;
+  --muted: #6b7280;
+  --accent: #0b63d6;
+  --accent-2: #06b6d4;
+  --text: #0f172a;
+  --radius: 14px;
+  --container: 1100px;
+  --glass: rgba(255,255,255,0.6);
+}
+
+*{box-sizing:border-box}
+html,body{height:100%}
+body{
+  margin:0;
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+  line-height:1.45;color:var(--text);background:linear-gradient(180deg, #f8fafc 0%, #eef2f6 100%);
+}
+
+.container{max-width:var(--container);margin:0 auto;padding:28px}
+
+/* Header / Hero */
+.hero{padding:12px 0 4px}
+.hero .container{display:flex;align-items:flex-start;gap:16px}
+.profile{flex:1}
+.avatar{width:140px;height:140px;border-radius:16px;object-fit:cover;box-shadow:0 10px 28px rgba(15,23,42,0.10);border:3px solid rgba(255,255,255,0.6)}
+.name{margin:0;font-size:28px;letter-spacing:-0.2px}
+.role{margin:.25rem 0;color:var(--muted);font-weight:600}
+.location{margin:6px 0;color:var(--muted);font-size:14px}
+.actions{margin-top:14px}
+.btn{display:inline-block;padding:9px 16px;border-radius:12px;background:var(--accent);color:#fff;text-decoration:none;font-weight:600;margin-right:10px;box-shadow:0 6px 18px rgba(11,99,214,0.12);transition:transform .12s ease,box-shadow .12s ease}
+.btn:hover{transform:translateY(-2px);box-shadow:0 10px 26px rgba(11,99,214,0.14)}
+.btn.ghost{background:transparent;color:var(--accent);border:1px solid rgba(11,99,214,0.12);box-shadow:none}
+
+/* Layout grid */
+.grid{display:grid;grid-template-columns:repeat(12,1fr);gap:12px;margin-top:6px}
+.card{background:var(--surface);padding:14px;border-radius:var(--radius);box-shadow:0 6px 18px rgba(15,23,42,0.06);border:1px solid rgba(15,23,42,0.03)}
+.summary{grid-column:1/-1;padding-top:6px}
+.experience{grid-column:1/-1}
+.skills{grid-column:1/-1}
+.education{grid-column:1/-1}
+.projects{grid-column:1/-1}
+.contact{grid-column:1/-1}
+
+@media(min-width:880px){
+  .summary{grid-column:span 8}
+  .experience{grid-column:span 8}
+  .skills{grid-column:span 4}
+  .education{grid-column:span 4}
+  .projects{grid-column:span 8}
+  .contact{grid-column:span 4}
+}
+
+h2{margin-top:0;margin-bottom:10px}
+.muted{color:var(--muted);font-size:14px}
+.meta{color:var(--muted);font-size:13px;margin-bottom:8px}
+
+/* Jobs */
+.job + .job{margin-top:8px}
+/* Experiencia: compacto */
+.card.experience{padding-top:10px;padding-bottom:10px}
+.experience h2{margin-bottom:6px}
+.experience .muted{margin-bottom:6px}
+.job h3{margin:0 0 4px;font-size:16px}
+.meta{color:var(--muted);font-size:13px;margin-bottom:4px}
+.experience ul{margin:6px 0 0;padding-left:18px}
+.experience li{margin-bottom:4px}
+
+/* Skills */
+
+.skills-grid{display:grid;grid-template-columns:1fr;gap:16px}
+.skill-list{list-style:none;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.card.skills .skill-list li{background:#f1f5f9;padding:8px 12px;border-radius:999px;color:var(--text);font-weight:600;font-size:13px}
+
+.skill-meter{height:10px;border-radius:999px;background:#eef2f7;overflow:hidden}
+.skill-meter > i{display:block;height:100%;background:linear-gradient(90deg,var(--accent),var(--accent-2));border-radius:999px}
+
+/* Two-column skills section on wide screens */
+@media(min-width:880px){
+  .skills-grid{grid-template-columns:1fr 1fr}
+}
+
+@media(max-width:540px){
+  .avatar{width:110px;height:110px}
+}
+
+/* Project list */
+.projects article{margin-bottom:12px}
+
+/* Footer */
+.site-footer{padding:24px 0;color:var(--muted);text-align:center}
+
+/* Accessibility */
+a:focus{outline:3px solid rgba(11,99,214,0.18);outline-offset:3px}
+
+/* Print */
+@media print{
+  body{background:#fff}
+  .actions,.avatar{display:none}
+  .container{padding:0}
+  .card{box-shadow:none;border:0}
+}
+
+/* Dark mode (respect user preference) */
+@media(prefers-color-scheme:dark){
+  :root{--bg:#071025;--surface:#071428;--text:#e6eef8;--muted:#a0aec0}
+  body{background:linear-gradient(180deg,#041022 0%, #071428 100%)}
+  .card{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));border-color:rgba(255,255,255,0.03);box-shadow:0 6px 24px rgba(2,6,23,0.6)}
+  .btn{box-shadow:0 6px 22px rgba(6,12,34,0.6)}
+}

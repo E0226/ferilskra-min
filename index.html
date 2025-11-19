@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+	<meta charset="utf-8" />
+	<meta name="viewport" content="width=device-width,initial-scale=1" />
+	<title>Elías Alonso Ramírez Bastidas — Resume</title>
+	<meta name="description" content="Online resume of Elías Alonso Ramírez Bastidas — student, web development skills." />
+	<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+	<header class="hero">
+		<div class="container">
+			<div class="profile">
+				<h1 class="name">Elías Alonso Ramírez Bastidas</h1>
+				<p class="role">High School Student — Interested in Web Development</p>
+				<p class="location">Student · <a href="mailto:eli02.ramirez26@gmail.com">eli02.ramirez26@gmail.com</a></p>
+				<div class="actions">
+					<a class="btn" href="#contact">Contact</a>
+					<a class="btn ghost" href="resume.pdf" download>Download PDF</a>
+				</div>
+			</div>
+			<img class="avatar" alt="Avatar — Elías Alonso" src="images/IMG_0873.jpeg" loading="lazy">
+		</div>
+	</header>
+
+	<main class="container grid">
+		<section class="card summary" id="about">
+			<h2>Summary</h2>
+			<p>I am a high school student with strong skills in HTML, CSS and JavaScript. I am interested in web development and improving user experience; I learn quickly and look for opportunities to participate in real, practical projects.</p>
+			<p class="muted">No formal professional experience yet — available for internships, personal projects or collaborations.</p>
+		</section>
+
+		<section class="card experience" id="experience">
+			<h2>Experience</h2>
+			<p class="muted">I do not yet have formal work experience. Below are some relevant projects and activities:</p>
+			<article class="job">
+				<h3>Personal Projects</h3>
+				<p class="meta">School and personal projects • Ongoing</p>
+				<ul>
+					<li>Developed small websites using HTML/CSS and JavaScript to practice UI concepts.</li>
+					<li>Studied and practiced web accessibility and coding best practices.</li>
+				</ul>
+				<p class="meta">Career plans: I plan to finish my high school studies and then attend university to continue my education.</p>
+			</article>
+		</section>
+
+		<section class="card skills" id="skills">
+			<h2>Skills</h2>
+			<div class="skills-grid">
+				<div>
+					<h3>Technical</h3>
+					<ul class="skill-list">
+						<li><strong>HTML &amp; CSS:</strong> Solid knowledge in layout, responsive design and styling best practices.</li>
+						<li><strong>JavaScript (ES6+):</strong> DOM manipulation, client-side logic and modern JS concepts.</li>
+						<li><strong>Frameworks &amp; Tools:</strong> Familiar with React and modern tooling such as Next.js and Vite.</li>
+						<li><strong>Accessibility &amp; Performance:</strong> Basic a11y practices and optimization for better user experience.</li>
+						<li><strong>Version Control &amp; DevOps:</strong> Comfortable with Git; basic knowledge of CI/CD and Docker.</li>
+					</ul>
+				</div>
+				<div>
+					<h3>Soft Skills</h3>
+					<ul class="skill-list">
+						<li><strong>Responsible:</strong> I meet deadlines and strive to deliver quality work.</li>
+						<li><strong>Highly committed:</strong> I learn quickly and commit to projects I take on.</li>
+						<li><strong>Disciplined:</strong> I maintain study and work habits to keep improving.</li>
+						<li><strong>Communication:</strong> I explain technical ideas clearly and collaborate well in teams.</li>
+					</ul>
+				</div>
+			</div>
+		</section>
+
+		<section class="card education" id="education">
+			<h2>Education</h2>
+			<p>High School — Student (in progress)</p>
+			<p class="muted">Current courses focused on science and technology. You can add your school name here if you wish.</p>
+		</section>
+
+		<section class="card projects" id="projects">
+			<h2>Projects</h2>
+			<article>
+				<h3>Practice Project — Personal Site</h3>
+				<p>Built a static site to practice layout and responsive design using HTML and CSS. Next goal: add interactivity with JavaScript.</p>
+			</article>
+		</section>
+
+		<section class="card contact" id="contact">
+			<h2>Contact</h2>
+			<p>Want to collaborate or give feedback? <a href="mailto:eli02.ramirez26@gmail.com">Send me an email</a>. I can also add GitHub or LinkedIn if you provide the links.</p>
+		</section>
+	</main>
+
+	<footer class="site-footer">
+		<div class="container">
+			<small>© <span id="year"></span> Elías Alonso Ramírez Bastidas — Built with HTML/CSS.</small>
+		</div>
+	</footer>
+
+	<script>
+		document.getElementById('year').textContent = new Date().getFullYear();
+	</script>
+</body>
+</html>
